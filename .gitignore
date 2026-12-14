@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+*.doc
+*.docx
+*.pdf
+*.xlsx
+*.log
+private/
+work/
+output/
